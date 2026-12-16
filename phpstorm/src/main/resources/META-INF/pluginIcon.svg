@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 64 64" role="img" aria-label="Caelrik UI">
+  <rect width="64" height="64" rx="14" fill="#0a58ca"/>
+  <path d="M43.3 20.7 26.5 17 16 32l10.5 15 16.8-3.7" fill="none" stroke="#9ec5fe" stroke-width="4" stroke-linejoin="round"/>
+  <g fill="#9ec5fe">
+    <circle cx="26.5" cy="17" r="5"/>
+    <circle cx="16" cy="32" r="5.5"/>
+    <circle cx="26.5" cy="47" r="5"/>
+    <circle cx="43.3" cy="43.3" r="5"/>
+  </g>
+  <circle cx="43.3" cy="20.7" r="6.5" fill="#fff"/>
+</svg>

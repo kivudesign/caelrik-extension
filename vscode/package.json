@@ -1,0 +1,198 @@
+{
+  "name": "caelrik-ui",
+  "displayName": "Caelrik UI",
+  "description": "Snippets, completion, hover docs, inspections, theme tools and setup checks for Caelrik UI, the accessible Bootstrap component suite for PHP, Laravel and Symfony.",
+  "version": "0.1.0",
+  "publisher": "kivudesign",
+  "license": "MIT",
+  "icon": "images/icon.png",
+  "galleryBanner": { "color": "#0a58ca", "theme": "dark" },
+  "homepage": "https://kivudesign.github.io/caelrik/",
+  "bugs": { "url": "https://github.com/kivudesign/caelrik-extension/issues" },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/kivudesign/caelrik-extension"
+  },
+  "engines": {
+    "vscode": "^1.90.0"
+  },
+  "categories": [
+    "Snippets",
+    "Programming Languages",
+    "Linters",
+    "Other"
+  ],
+  "keywords": [
+    "caelrik",
+    "php",
+    "laravel",
+    "symfony",
+    "blade",
+    "twig",
+    "bootstrap",
+    "components"
+  ],
+  "main": "./out/extension.js",
+  "activationEvents": [
+    "onLanguage:php",
+    "onLanguage:blade",
+    "onLanguage:twig",
+    "onLanguage:html",
+    "onLanguage:javascript",
+    "onLanguage:typescript",
+    "workspaceContains:**/composer.json"
+  ],
+  "contributes": {
+    "commands": [
+      {
+        "command": "caelrik.check",
+        "title": "Run Setup Check",
+        "category": "Caelrik"
+      },
+      {
+        "command": "caelrik.publishAssets",
+        "title": "Publish Assets",
+        "category": "Caelrik"
+      },
+      {
+        "command": "caelrik.newTheme",
+        "title": "New Theme File",
+        "category": "Caelrik"
+      },
+      {
+        "command": "caelrik.themeCheck",
+        "title": "Check Theme Contrast",
+        "category": "Caelrik"
+      },
+      {
+        "command": "caelrik.themeBuild",
+        "title": "Build Theme Stylesheet",
+        "category": "Caelrik"
+      },
+      {
+        "command": "caelrik.openDocs",
+        "title": "Open Documentation",
+        "category": "Caelrik",
+        "icon": "$(book)"
+      },
+      {
+        "command": "caelrik.insertComponent",
+        "title": "Insert Component",
+        "category": "Caelrik",
+        "icon": "$(insert)"
+      }
+    ],
+    "menus": {
+      "commandPalette": [
+        {
+          "command": "caelrik.themeCheck",
+          "when": "resourceExtname == .json"
+        },
+        {
+          "command": "caelrik.themeBuild",
+          "when": "resourceExtname == .json"
+        },
+        {
+          "command": "caelrik.insertComponent",
+          "when": "editorLangId == php"
+        }
+      ],
+      "explorer/context": [
+        {
+          "command": "caelrik.themeCheck",
+          "when": "resourceFilename =~ /caelrik-theme\\.json$/",
+          "group": "caelrik"
+        },
+        {
+          "command": "caelrik.themeBuild",
+          "when": "resourceFilename =~ /caelrik-theme\\.json$/",
+          "group": "caelrik"
+        }
+      ],
+      "editor/context": [
+        {
+          "command": "caelrik.openDocs",
+          "when": "editorLangId == php || editorLangId == blade || editorLangId == twig",
+          "group": "caelrik"
+        }
+      ],
+      "view/item/context": [
+        {
+          "command": "caelrik.insertComponent",
+          "when": "view == caelrik.components && viewItem == caelrikComponent",
+          "group": "inline"
+        },
+        {
+          "command": "caelrik.openDocs",
+          "when": "view == caelrik.components && viewItem == caelrikComponent",
+          "group": "inline"
+        }
+      ],
+      "view/title": [
+        {
+          "command": "caelrik.check",
+          "when": "view == caelrik.components",
+          "group": "navigation"
+        }
+      ]
+    },
+    "views": {
+      "explorer": [
+        {
+          "id": "caelrik.components",
+          "name": "Caelrik Components",
+          "when": "caelrik.inProject || config.caelrik.alwaysShowComponents"
+        }
+      ]
+    },
+    "jsonValidation": [
+      {
+        "fileMatch": [
+          "caelrik-theme.json",
+          "*.caelrik-theme.json"
+        ],
+        "url": "./schemas/theme.schema.json"
+      }
+    ],
+    "configuration": {
+      "title": "Caelrik UI",
+      "properties": {
+        "caelrik.phpPath": {
+          "type": "string",
+          "default": "php",
+          "description": "The PHP executable used to run caelrik-check, caelrik-theme, artisan and bin/console."
+        },
+        "caelrik.inspections.enabled": {
+          "type": "boolean",
+          "default": true,
+          "description": "Report Caelrik problems: an unconditional file manager authorization, a removed theme, a secret declared as a grid column."
+        },
+        "caelrik.autoImport": {
+          "type": "boolean",
+          "default": true,
+          "description": "Add the use statements of the classes a PHP snippet uses."
+        },
+        "caelrik.alwaysShowComponents": {
+          "type": "boolean",
+          "default": false,
+          "description": "Show the Caelrik Components view even when composer.json does not require caelrik/ui."
+        }
+      }
+    }
+  },
+  "scripts": {
+    "prebuild": "node ../shared/build.mjs",
+    "build": "tsc -p .",
+    "watch": "tsc -watch -p .",
+    "test": "npm run build && node --test \"out/test/**/*.test.js\"",
+    "test:integration": "npm run build && node out/test/integration/run.js",
+    "package": "npm run build && vsce package --no-dependencies"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/vscode": "~1.90.0",
+    "@vscode/test-electron": "^3.1.0",
+    "@vscode/vsce": "^3.2.0",
+    "typescript": "^5.6.0"
+  }
+}

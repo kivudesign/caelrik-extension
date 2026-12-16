@@ -1,0 +1,12 @@
+<html>
+<body>
+Reports Caelrik UI code that is unsafe or no longer works:
+<ul>
+  <li><code>FileManagerConnector::run(…, authorized: true)</code>: anyone could browse, upload and delete files. Pass the result of a real permission check.</li>
+  <li>The Material and Tailwind themes, removed in Caelrik UI 0.2.0, in <code>Assets::tags()</code>, <code>&lt;x-caelrik-assets&gt;</code> or <code>caelrik_assets()</code>. A quick fix removes them.</li>
+  <li>A secret (password, token, API key) declared as a grid column: a grid sends its columns to the browser, hidden ones too.</li>
+</ul>
+<!-- tooltip end -->
+<p>Works in PHP, Blade and Twig files.</p>
+</body>
+</html>

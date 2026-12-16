@@ -1,0 +1,609 @@
+<templateSet group="Caelrik">
+  <template name="cael-accordion" value="$$$V1$ = \Caelrik\Ui\Components\Accordion::make('$V2$')$END$;" description="Accordion: Panels that open and close under their headings (the WAI-ARIA accordion; the Telerik PanelBar): a FAQ, a settings page in sections, filters in a side" toReformat="true" toShortenFQNames="true">
+    <variable name="V1" expression="" defaultValue="&quot;accordion&quot;" alwaysStopAt="true" />
+    <variable name="V2" expression="" defaultValue="&quot;accordion&quot;" alwaysStopAt="true" />
+    <context>
+      <option name="PHP" value="true" />
+    </context>
+  </template>
+  <template name="cael-adminlayout" value="$$$V1$ = \Caelrik\Ui\Components\AdminLayout::make('$V2$')$END$;" description="AdminLayout: The frame of an admin screen: a skip link, an app bar (brand, your items, the user menu), a sidebar with the navigation, and the main content with " toReformat="true" toShortenFQNames="true">
+    <variable name="V1" expression="" defaultValue="&quot;adminlayout&quot;" alwaysStopAt="true" />
+    <variable name="V2" expression="" defaultValue="&quot;adminlayout&quot;" alwaysStopAt="true" />
+    <context>
+      <option name="PHP" value="true" />
+    </context>
+  </template>
+  <template name="cael-avatar" value="$$$V1$ = \Caelrik\Ui\Components\Avatar::make('$V2$')$END$;" description="Avatar: A person's picture, or their initials on a color picked from their name (AA contrast). It is an image named after the person (&quot;Ada Lovelace, online&quot;), o" toReformat="true" toShortenFQNames="true">
+    <variable name="V1" expression="" defaultValue="&quot;avatar&quot;" alwaysStopAt="true" />
+    <variable name="V2" expression="" defaultValue="&quot;avatar&quot;" alwaysStopAt="true" />
+    <context>
+      <option name="PHP" value="true" />
+    </context>
+  </template>
+  <template name="cael-badge" value="$$$V1$ = \Caelrik\Ui\Components\Badge::make('$V2$')$END$;" description="Badge: A badge: a short status or count, in a Bootstrap color with an AA contrast (text-bg-*). A hidden text completes it for screen readers: &quot;3&quot; reads &quot;3 unrea" toReformat="true" toShortenFQNames="true">
+    <variable name="V1" expression="" defaultValue="&quot;badge&quot;" alwaysStopAt="true" />
+    <variable name="V2" expression="" defaultValue="&quot;badge&quot;" alwaysStopAt="true" />
+    <context>
+      <option name="PHP" value="true" />
+    </context>
+  </template>
+  <template name="cael-barcode" value="$$$V1$ = \Caelrik\Ui\Components\Barcode::make('$V2$')$END$;" description="Barcode: A one-dimensional barcode drawn by PHP as an SVG (no JavaScript, no inline styles), with its value written under it as text. - code128 (default): any A" toReformat="true" toShortenFQNames="true">
+    <variable name="V1" expression="" defaultValue="&quot;barcode&quot;" alwaysStopAt="true" />
+    <variable name="V2" expression="" defaultValue="&quot;barcode&quot;" alwaysStopAt="true" />
+    <context>
+      <option name="PHP" value="true" />
+    </context>
+  </template>
+  <template name="cael-breadcrumb" value="$$$V1$ = \Caelrik\Ui\Components\Breadcrumb::make('$V2$')$END$;" description="Breadcrumb: Where the page sits: Home / Members / Ada Lovelace. A navigation landmark with an ordered list; the last item is the current page (aria-current=&quot;pag" toReformat="true" toShortenFQNames="true">
+    <variable name="V1" expression="" defaultValue="&quot;breadcrumb&quot;" alwaysStopAt="true" />
+    <variable name="V2" expression="" defaultValue="&quot;breadcrumb&quot;" alwaysStopAt="true" />
+    <context>
+      <option name="PHP" value="true" />
+    </context>
+  </template>
+  <template name="cael-card" value="$$$V1$ = \Caelrik\Ui\Components\Card::make('$V2$')$END$;" description="Card: A card: a title, text, a picture, content, actions and a footer (Bootstrap's card). With link(), the title is a link whose click area covers the card, whi" toReformat="true" toShortenFQNames="true">
+    <variable name="V1" expression="" defaultValue="&quot;card&quot;" alwaysStopAt="true" />
+    <variable name="V2" expression="" defaultValue="&quot;card&quot;" alwaysStopAt="true" />
+    <context>
+      <option name="PHP" value="true" />
+    </context>
+  </template>
+  <template name="cael-carousel" value="$$$V1$ = \Caelrik\Ui\Components\Carousel::make('$V2$')$END$;" description="Carousel: A carousel (the WAI-ARIA carousel pattern): slides shown one at a time, with Previous and Next buttons and a button per slide. - Each slide is a group" toReformat="true" toShortenFQNames="true">
+    <variable name="V1" expression="" defaultValue="&quot;carousel&quot;" alwaysStopAt="true" />
+    <variable name="V2" expression="" defaultValue="&quot;carousel&quot;" alwaysStopAt="true" />
+    <context>
+      <option name="PHP" value="true" />
+    </context>
+  </template>
+  <template name="cael-chart" value="$$$V1$ = \Caelrik\Ui\Components\Chart::make('$V2$')$END$;" description="Chart: Chart backed by Apache ECharts." toReformat="true" toShortenFQNames="true">
+    <variable name="V1" expression="" defaultValue="&quot;chart&quot;" alwaysStopAt="true" />
+    <variable name="V2" expression="" defaultValue="&quot;chart&quot;" alwaysStopAt="true" />
+    <context>
+      <option name="PHP" value="true" />
+    </context>
+  </template>
+  <template name="cael-chip" value="$$$V1$ = \Caelrik\Ui\Components\Chip::make('$V2$')$END$;" description="Chip: A chip: a compact label, plain, removable or selectable. - removable(): a Remove button (&quot;Remove PHP&quot;) takes the chip and its hidden field away (JavaScrip" toReformat="true" toShortenFQNames="true">
+    <variable name="V1" expression="" defaultValue="&quot;chip&quot;" alwaysStopAt="true" />
+    <variable name="V2" expression="" defaultValue="&quot;chip&quot;" alwaysStopAt="true" />
+    <context>
+      <option name="PHP" value="true" />
+    </context>
+  </template>
+  <template name="cael-contextmenu" value="$$$V1$ = \Caelrik\Ui\Components\ContextMenu::make('$V2$')$END$;" description="ContextMenu: A menu of actions for an element, opened by a right click, Shift+F10 or the Menu key on it: the files of a list, a grid's rows, the cards of a page" toReformat="true" toShortenFQNames="true">
+    <variable name="V1" expression="" defaultValue="&quot;contextmenu&quot;" alwaysStopAt="true" />
+    <variable name="V2" expression="" defaultValue="&quot;contextmenu&quot;" alwaysStopAt="true" />
+    <context>
+      <option name="PHP" value="true" />
+    </context>
+  </template>
+  <template name="cael-diagram" value="$$$V1$ = \Caelrik\Ui\Components\Diagram::make('$V2$')$END$;" description="Diagram: A flowchart laid out and drawn by PHP as an SVG, written as text, made interactive, live and editable by a small script. Without JavaScript, the drawin" toReformat="true" toShortenFQNames="true">
+    <variable name="V1" expression="" defaultValue="&quot;diagram&quot;" alwaysStopAt="true" />
+    <variable name="V2" expression="" defaultValue="&quot;diagram&quot;" alwaysStopAt="true" />
+    <context>
+      <option name="PHP" value="true" />
+    </context>
+  </template>
+  <template name="cael-filemanager" value="$$$V1$ = \Caelrik\Ui\Components\FileManager::make('$V2$')$END$;" description="FileManager: File manager (elFinder). The connector endpoint runs FileManagerConnector::run()." toReformat="true" toShortenFQNames="true">
+    <variable name="V1" expression="" defaultValue="&quot;filemanager&quot;" alwaysStopAt="true" />
+    <variable name="V2" expression="" defaultValue="&quot;filemanager&quot;" alwaysStopAt="true" />
+    <context>
+      <option name="PHP" value="true" />
+    </context>
+  </template>
+  <template name="cael-form" value="$$$V1$ = \Caelrik\Ui\Components\Form::make('$V2$')$END$;" description="Form: Bootstrap form whose fields are checked in the browser before it is sent, with input masks (Inputmask)." toReformat="true" toShortenFQNames="true">
+    <variable name="V1" expression="" defaultValue="&quot;form&quot;" alwaysStopAt="true" />
+    <variable name="V2" expression="" defaultValue="&quot;form&quot;" alwaysStopAt="true" />
+    <context>
+      <option name="PHP" value="true" />
+    </context>
+  </template>
+  <template name="cael-gantt" value="$$$V1$ = \Caelrik\Ui\Components\Gantt::make('$V2$')$END$;" description="Gantt: A Gantt chart: a table of tasks (name, start, end, progress, what each depends on) whose last column is the timeline. Every row draws its own bar as an S" toReformat="true" toShortenFQNames="true">
+    <variable name="V1" expression="" defaultValue="&quot;gantt&quot;" alwaysStopAt="true" />
+    <variable name="V2" expression="" defaultValue="&quot;gantt&quot;" alwaysStopAt="true" />
+    <context>
+      <option name="PHP" value="true" />
+    </context>
+  </template>
+  <template name="cael-gauge" value="$$$V1$ = \Caelrik\Ui\Components\Gauge::make('$V2$')$END$;" description="Gauge: A gauge: a value on a scale, as a dial with a needle (default) or a bar, drawn by ECharts. It is a meter (role=&quot;meter&quot;) named by its label, whose value t" toReformat="true" toShortenFQNames="true">
+    <variable name="V1" expression="" defaultValue="&quot;gauge&quot;" alwaysStopAt="true" />
+    <variable name="V2" expression="" defaultValue="&quot;gauge&quot;" alwaysStopAt="true" />
+    <context>
+      <option name="PHP" value="true" />
+    </context>
+  </template>
+  <template name="cael-grid" value="$$$V1$ = \Caelrik\Ui\Components\Grid::make('$V2$')$END$;" description="Grid: Data grid backed by DataTables." toReformat="true" toShortenFQNames="true">
+    <variable name="V1" expression="" defaultValue="&quot;grid&quot;" alwaysStopAt="true" />
+    <variable name="V2" expression="" defaultValue="&quot;grid&quot;" alwaysStopAt="true" />
+    <context>
+      <option name="PHP" value="true" />
+    </context>
+  </template>
+  <template name="cael-listview" value="$$$V1$ = \Caelrik\Ui\Components\ListView::make('$V2$')$END$;" description="ListView: A list of items, one per row, with a pager: articles, people, products, notifications." toReformat="true" toShortenFQNames="true">
+    <variable name="V1" expression="" defaultValue="&quot;listview&quot;" alwaysStopAt="true" />
+    <variable name="V2" expression="" defaultValue="&quot;listview&quot;" alwaysStopAt="true" />
+    <context>
+      <option name="PHP" value="true" />
+    </context>
+  </template>
+  <template name="cael-loader" value="$$$V1$ = \Caelrik\Ui\Components\Loader::make('$V2$')$END$;" description="Loader: A loading indicator: Bootstrap's spinner in a status region that says what is loading (&quot;Loading orders&quot;), hidden or shown. The spinner slows down for re" toReformat="true" toShortenFQNames="true">
+    <variable name="V1" expression="" defaultValue="&quot;loader&quot;" alwaysStopAt="true" />
+    <variable name="V2" expression="" defaultValue="&quot;loader&quot;" alwaysStopAt="true" />
+    <context>
+      <option name="PHP" value="true" />
+    </context>
+  </template>
+  <template name="cael-map" value="$$$V1$ = \Caelrik\Ui\Components\Map::make('$V2$')$END$;" description="Map: A map (Leaflet) with markers, and the same places written as a list under it. - The list is the text alternative: each place's name, description and link, " toReformat="true" toShortenFQNames="true">
+    <variable name="V1" expression="" defaultValue="&quot;map&quot;" alwaysStopAt="true" />
+    <variable name="V2" expression="" defaultValue="&quot;map&quot;" alwaysStopAt="true" />
+    <context>
+      <option name="PHP" value="true" />
+    </context>
+  </template>
+  <template name="cael-mediaplayer" value="$$$V1$ = \Caelrik\Ui\Components\MediaPlayer::make('$V2$')$END$;" description="MediaPlayer: A video or audio player: a native &lt;video&gt; or &lt;audio&gt; element (it plays without JavaScript, with the browser's controls), which Plyr gives the same " toReformat="true" toShortenFQNames="true">
+    <variable name="V1" expression="" defaultValue="&quot;mediaplayer&quot;" alwaysStopAt="true" />
+    <variable name="V2" expression="" defaultValue="&quot;mediaplayer&quot;" alwaysStopAt="true" />
+    <context>
+      <option name="PHP" value="true" />
+    </context>
+  </template>
+  <template name="cael-menubutton" value="$$$V1$ = \Caelrik\Ui\Components\MenuButton::make('$V2$')$END$;" description="MenuButton: A button that opens a menu of links and actions (the WAI-ARIA menu button; the Telerik DropDownButton): Export ▾ → CSV, Excel, Print." toReformat="true" toShortenFQNames="true">
+    <variable name="V1" expression="" defaultValue="&quot;menubutton&quot;" alwaysStopAt="true" />
+    <variable name="V2" expression="" defaultValue="&quot;menubutton&quot;" alwaysStopAt="true" />
+    <context>
+      <option name="PHP" value="true" />
+    </context>
+  </template>
+  <template name="cael-modal" value="$$$V1$ = \Caelrik\Ui\Components\Modal::make('$V2$')$END$;" description="Modal: Bootstrap modal dialog. Bootstrap's JS (the page's bootstrap.bundle) handles opening, focus trapping, Escape and returning focus to the trigger." toReformat="true" toShortenFQNames="true">
+    <variable name="V1" expression="" defaultValue="&quot;modal&quot;" alwaysStopAt="true" />
+    <variable name="V2" expression="" defaultValue="&quot;modal&quot;" alwaysStopAt="true" />
+    <context>
+      <option name="PHP" value="true" />
+    </context>
+  </template>
+  <template name="cael-navigation" value="$$$V1$ = \Caelrik\Ui\Components\Navigation::make('$V2$')$END$;" description="Navigation: An application's navigation: links, and groups of links that open and close. The sidebar of an AdminLayout (the Telerik Drawer), or a navigation any" toReformat="true" toShortenFQNames="true">
+    <variable name="V1" expression="" defaultValue="&quot;navigation&quot;" alwaysStopAt="true" />
+    <variable name="V2" expression="" defaultValue="&quot;navigation&quot;" alwaysStopAt="true" />
+    <context>
+      <option name="PHP" value="true" />
+    </context>
+  </template>
+  <template name="cael-notification" value="$$$V1$ = \Caelrik\Ui\Components\Notification::make('$V2$')$END$;" description="Notification: Toast notifications on Bootstrap's toasts, typically from flash messages after a redirect. Caelrik's script places, announces and closes them: no " toReformat="true" toShortenFQNames="true">
+    <variable name="V1" expression="" defaultValue="&quot;notification&quot;" alwaysStopAt="true" />
+    <variable name="V2" expression="" defaultValue="&quot;notification&quot;" alwaysStopAt="true" />
+    <context>
+      <option name="PHP" value="true" />
+    </context>
+  </template>
+  <template name="cael-orgchart" value="$$$V1$ = \Caelrik\Ui\Components\OrgChart::make('$V2$')$END$;" description="OrgChart: An organization chart: people in nested lists, drawn as a tree by CSS (connectors are borders, no inline styles), and made interactive by a small scri" toReformat="true" toShortenFQNames="true">
+    <variable name="V1" expression="" defaultValue="&quot;orgchart&quot;" alwaysStopAt="true" />
+    <variable name="V2" expression="" defaultValue="&quot;orgchart&quot;" alwaysStopAt="true" />
+    <context>
+      <option name="PHP" value="true" />
+    </context>
+  </template>
+  <template name="cael-pdfviewer" value="$$$V1$ = \Caelrik\Ui\Components\PdfViewer::make('$V2$')$END$;" description="PdfViewer: A PDF viewer (PDF.js, loaded only by pages that use it): the pages drawn in a scrolling area, with a text layer that screen readers read and the brow" toReformat="true" toShortenFQNames="true">
+    <variable name="V1" expression="" defaultValue="&quot;pdfviewer&quot;" alwaysStopAt="true" />
+    <variable name="V2" expression="" defaultValue="&quot;pdfviewer&quot;" alwaysStopAt="true" />
+    <context>
+      <option name="PHP" value="true" />
+    </context>
+  </template>
+  <template name="cael-popover" value="$$$V1$ = \Caelrik\Ui\Components\Popover::make('$V2$')$END$;" description="Popover: A popover: a button that shows a small panel of content next to it (help, details, a few links). It is a native disclosure (&lt;details&gt;), so it opens wit" toReformat="true" toShortenFQNames="true">
+    <variable name="V1" expression="" defaultValue="&quot;popover&quot;" alwaysStopAt="true" />
+    <variable name="V2" expression="" defaultValue="&quot;popover&quot;" alwaysStopAt="true" />
+    <context>
+      <option name="PHP" value="true" />
+    </context>
+  </template>
+  <template name="cael-progress" value="$$$V1$ = \Caelrik\Ui\Components\Progress::make('$V2$')$END$;" description="Progress: Progress: a bar (a native &lt;progress&gt;, sized without inline styles) or a circle (an SVG progressbar), named by its label, its value shown or not. Witho" toReformat="true" toShortenFQNames="true">
+    <variable name="V1" expression="" defaultValue="&quot;progress&quot;" alwaysStopAt="true" />
+    <variable name="V2" expression="" defaultValue="&quot;progress&quot;" alwaysStopAt="true" />
+    <context>
+      <option name="PHP" value="true" />
+    </context>
+  </template>
+  <template name="cael-qrcode" value="$$$V1$ = \Caelrik\Ui\Components\QrCode::make('$V2$')$END$;" description="QrCode: A QR code drawn by PHP as an SVG (no JavaScript, no inline styles), with its content written under it, so that nobody needs a phone to read it. - The dr" toReformat="true" toShortenFQNames="true">
+    <variable name="V1" expression="" defaultValue="&quot;qrcode&quot;" alwaysStopAt="true" />
+    <variable name="V2" expression="" defaultValue="&quot;qrcode&quot;" alwaysStopAt="true" />
+    <context>
+      <option name="PHP" value="true" />
+    </context>
+  </template>
+  <template name="cael-recordview" value="$$$V1$ = \Caelrik\Ui\Components\RecordView::make('$V2$')$END$;" description="RecordView: A read-only layout of a record's fields, by sections (Filament's infolists): each section a heading and a description list of labels and values, in " toReformat="true" toShortenFQNames="true">
+    <variable name="V1" expression="" defaultValue="&quot;recordview&quot;" alwaysStopAt="true" />
+    <variable name="V2" expression="" defaultValue="&quot;recordview&quot;" alwaysStopAt="true" />
+    <context>
+      <option name="PHP" value="true" />
+    </context>
+  </template>
+  <template name="cael-scheduler" value="$$$V1$ = \Caelrik\Ui\Components\Scheduler::make('$V2$')$END$;" description="Scheduler: Scheduler / calendar backed by FullCalendar (MIT plugins only)." toReformat="true" toShortenFQNames="true">
+    <variable name="V1" expression="" defaultValue="&quot;scheduler&quot;" alwaysStopAt="true" />
+    <variable name="V2" expression="" defaultValue="&quot;scheduler&quot;" alwaysStopAt="true" />
+    <context>
+      <option name="PHP" value="true" />
+    </context>
+  </template>
+  <template name="cael-skeleton" value="$$$V1$ = \Caelrik\Ui\Components\Skeleton::make('$V2$')$END$;" description="Skeleton: A skeleton: grey shapes standing for content that is loading (Bootstrap's placeholders). Screen readers hear its status (&quot;Loading profile&quot;), not the s" toReformat="true" toShortenFQNames="true">
+    <variable name="V1" expression="" defaultValue="&quot;skeleton&quot;" alwaysStopAt="true" />
+    <variable name="V2" expression="" defaultValue="&quot;skeleton&quot;" alwaysStopAt="true" />
+    <context>
+      <option name="PHP" value="true" />
+    </context>
+  </template>
+  <template name="cael-sparkline" value="$$$V1$ = \Caelrik\Ui\Components\Sparkline::make('$V2$')$END$;" description="Sparkline: A sparkline: a small chart drawn by ECharts, the size of a word, for text, table cells and record views; hovering it shows each value. It is an image" toReformat="true" toShortenFQNames="true">
+    <variable name="V1" expression="" defaultValue="&quot;sparkline&quot;" alwaysStopAt="true" />
+    <variable name="V2" expression="" defaultValue="&quot;sparkline&quot;" alwaysStopAt="true" />
+    <context>
+      <option name="PHP" value="true" />
+    </context>
+  </template>
+  <template name="cael-splitbutton" value="$$$V1$ = \Caelrik\Ui\Components\SplitButton::make('$V2$')$END$;" description="SplitButton: A main action with a menu of others beside it: Save | ▾ Save as draft, Save and close. The main action is any Action; the arrow is a menu button na" toReformat="true" toShortenFQNames="true">
+    <variable name="V1" expression="" defaultValue="&quot;splitbutton&quot;" alwaysStopAt="true" />
+    <variable name="V2" expression="" defaultValue="&quot;splitbutton&quot;" alwaysStopAt="true" />
+    <context>
+      <option name="PHP" value="true" />
+    </context>
+  </template>
+  <template name="cael-splitter" value="$$$V1$ = \Caelrik\Ui\Components\Splitter::make('$V2$')$END$;" description="Splitter: Panes side by side (or one above the other) that the user resizes: a file list and a preview, a form and its help (the WAI-ARIA window splitter)." toReformat="true" toShortenFQNames="true">
+    <variable name="V1" expression="" defaultValue="&quot;splitter&quot;" alwaysStopAt="true" />
+    <variable name="V2" expression="" defaultValue="&quot;splitter&quot;" alwaysStopAt="true" />
+    <context>
+      <option name="PHP" value="true" />
+    </context>
+  </template>
+  <template name="cael-stat" value="$$$V1$ = \Caelrik\Ui\Components\Stat::make('$V2$')$END$;" description="Stat: A stat tile: a label, a value, a trend against a previous period and a sparkline." toReformat="true" toShortenFQNames="true">
+    <variable name="V1" expression="" defaultValue="&quot;stat&quot;" alwaysStopAt="true" />
+    <variable name="V2" expression="" defaultValue="&quot;stat&quot;" alwaysStopAt="true" />
+    <context>
+      <option name="PHP" value="true" />
+    </context>
+  </template>
+  <template name="cael-stats" value="$$$V1$ = \Caelrik\Ui\Components\Stats::make('$V2$')$END$;" description="Stats: A row of stat tiles: a list, named by its label or its visible heading, in 1 to 6 columns (two on small screens, one on phones)." toReformat="true" toShortenFQNames="true">
+    <variable name="V1" expression="" defaultValue="&quot;stats&quot;" alwaysStopAt="true" />
+    <variable name="V2" expression="" defaultValue="&quot;stats&quot;" alwaysStopAt="true" />
+    <context>
+      <option name="PHP" value="true" />
+    </context>
+  </template>
+  <template name="cael-tabs" value="$$$V1$ = \Caelrik\Ui\Components\Tabs::make('$V2$')$END$;" description="Tabs: Bootstrap tabs following the WAI-ARIA tabs pattern (tablist, tab, tabpanel). Bootstrap's JS switches panels and handles arrow-key navigation." toReformat="true" toShortenFQNames="true">
+    <variable name="V1" expression="" defaultValue="&quot;tabs&quot;" alwaysStopAt="true" />
+    <variable name="V2" expression="" defaultValue="&quot;tabs&quot;" alwaysStopAt="true" />
+    <context>
+      <option name="PHP" value="true" />
+    </context>
+  </template>
+  <template name="cael-taskboard" value="$$$V1$ = \Caelrik\Ui\Components\TaskBoard::make('$V2$')$END$;" description="TaskBoard: A task board (Kanban): columns of cards that move from one column to another." toReformat="true" toShortenFQNames="true">
+    <variable name="V1" expression="" defaultValue="&quot;taskboard&quot;" alwaysStopAt="true" />
+    <variable name="V2" expression="" defaultValue="&quot;taskboard&quot;" alwaysStopAt="true" />
+    <context>
+      <option name="PHP" value="true" />
+    </context>
+  </template>
+  <template name="cael-themebuilder" value="$$$V1$ = \Caelrik\Ui\Components\ThemeBuilder::make('$V2$')$END$;" description="ThemeBuilder: Edit a theme's tokens with a live preview of real components and a WCAG contrast report, then export the stylesheet (Theme::toCss()) or the theme " toReformat="true" toShortenFQNames="true">
+    <variable name="V1" expression="" defaultValue="&quot;themebuilder&quot;" alwaysStopAt="true" />
+    <variable name="V2" expression="" defaultValue="&quot;themebuilder&quot;" alwaysStopAt="true" />
+    <context>
+      <option name="PHP" value="true" />
+    </context>
+  </template>
+  <template name="cael-tilelayout" value="$$$V1$ = \Caelrik\Ui\Components\TileLayout::make('$V2$')$END$;" description="TileLayout: A dashboard of tiles on a grid of columns: each tile a titled region, as wide and as high as its spans. The user can rearrange them (reorderable(), " toReformat="true" toShortenFQNames="true">
+    <variable name="V1" expression="" defaultValue="&quot;tilelayout&quot;" alwaysStopAt="true" />
+    <variable name="V2" expression="" defaultValue="&quot;tilelayout&quot;" alwaysStopAt="true" />
+    <context>
+      <option name="PHP" value="true" />
+    </context>
+  </template>
+  <template name="cael-timeline" value="$$$V1$ = \Caelrik\Ui\Components\Timeline::make('$V2$')$END$;" description="Timeline: A timeline: an ordered list of events, each with a title, a time (a &lt;time&gt; element for a date), a description, a colored marker (a dot, a short text o" toReformat="true" toShortenFQNames="true">
+    <variable name="V1" expression="" defaultValue="&quot;timeline&quot;" alwaysStopAt="true" />
+    <variable name="V2" expression="" defaultValue="&quot;timeline&quot;" alwaysStopAt="true" />
+    <context>
+      <option name="PHP" value="true" />
+    </context>
+  </template>
+  <template name="cael-toolbar" value="$$$V1$ = \Caelrik\Ui\Components\Toolbar::make('$V2$')$END$;" description="Toolbar: A row of controls: actions, menu buttons, split buttons, your own buttons and fields." toReformat="true" toShortenFQNames="true">
+    <variable name="V1" expression="" defaultValue="&quot;toolbar&quot;" alwaysStopAt="true" />
+    <variable name="V2" expression="" defaultValue="&quot;toolbar&quot;" alwaysStopAt="true" />
+    <context>
+      <option name="PHP" value="true" />
+    </context>
+  </template>
+  <template name="cael-tooltip" value="$$$V1$ = \Caelrik\Ui\Components\Tooltip::make('$V2$')$END$;" description="Tooltip: A tooltip: a short text describing a control, shown while it is hovered or focused (the WAI-ARIA tooltip pattern). It meets WCAG 1.4.13: the pointer ca" toReformat="true" toShortenFQNames="true">
+    <variable name="V1" expression="" defaultValue="&quot;tooltip&quot;" alwaysStopAt="true" />
+    <variable name="V2" expression="" defaultValue="&quot;tooltip&quot;" alwaysStopAt="true" />
+    <context>
+      <option name="PHP" value="true" />
+    </context>
+  </template>
+  <template name="cael-treelist" value="$$$V1$ = \Caelrik\Ui\Components\TreeList::make('$V2$')$END$;" description="TreeList: A table whose rows nest like a tree: tasks and subtasks, an organisation, a budget with its lines, folders with their sizes." toReformat="true" toShortenFQNames="true">
+    <variable name="V1" expression="" defaultValue="&quot;treelist&quot;" alwaysStopAt="true" />
+    <variable name="V2" expression="" defaultValue="&quot;treelist&quot;" alwaysStopAt="true" />
+    <context>
+      <option name="PHP" value="true" />
+    </context>
+  </template>
+  <template name="cael-treeview" value="$$$V1$ = \Caelrik\Ui\Components\TreeView::make('$V2$')$END$;" description="TreeView: A tree of nodes: folders, categories, an outline, a site's pages." toReformat="true" toShortenFQNames="true">
+    <variable name="V1" expression="" defaultValue="&quot;treeview&quot;" alwaysStopAt="true" />
+    <variable name="V2" expression="" defaultValue="&quot;treeview&quot;" alwaysStopAt="true" />
+    <context>
+      <option name="PHP" value="true" />
+    </context>
+  </template>
+  <template name="cael-usermenu" value="$$$V1$ = \Caelrik\Ui\Components\UserMenu::make('$V2$')$END$;" description="UserMenu: The signed-in user's menu, in an app bar: their name and picture (or initials), and links such as Profile, plus actions such as Sign out (an Action::r" toReformat="true" toShortenFQNames="true">
+    <variable name="V1" expression="" defaultValue="&quot;usermenu&quot;" alwaysStopAt="true" />
+    <variable name="V2" expression="" defaultValue="&quot;usermenu&quot;" alwaysStopAt="true" />
+    <context>
+      <option name="PHP" value="true" />
+    </context>
+  </template>
+  <template name="cael-grid-full" value="$$$V1$ = \Caelrik\Ui\Components\Grid::make('$V2$')&#10;    -&gt;caption('$V3$')&#10;    -&gt;url('$V4$')&#10;    -&gt;column('$V5$')&#10;    -&gt;column('$V6$', '$V7$')&#10;    -&gt;column('$V8$', '$V9$', fn (\Caelrik\Ui\Components\Grid\Column $$c) =&gt; $$c-&gt;searchable(false))&#10;    -&gt;export('copy', 'csv', 'print');$END$" description="Grid with server-side data, columns and export" toReformat="true" toShortenFQNames="true">
+    <variable name="V1" expression="" defaultValue="&quot;grid&quot;" alwaysStopAt="true" />
+    <variable name="V2" expression="" defaultValue="&quot;users&quot;" alwaysStopAt="true" />
+    <variable name="V3" expression="" defaultValue="&quot;Users&quot;" alwaysStopAt="true" />
+    <variable name="V4" expression="" defaultValue="&quot;/users/data&quot;" alwaysStopAt="true" />
+    <variable name="V5" expression="" defaultValue="&quot;name&quot;" alwaysStopAt="true" />
+    <variable name="V6" expression="" defaultValue="&quot;email&quot;" alwaysStopAt="true" />
+    <variable name="V7" expression="" defaultValue="&quot;E-mail&quot;" alwaysStopAt="true" />
+    <variable name="V8" expression="" defaultValue="&quot;created_at&quot;" alwaysStopAt="true" />
+    <variable name="V9" expression="" defaultValue="&quot;Created&quot;" alwaysStopAt="true" />
+    <context>
+      <option name="PHP" value="true" />
+    </context>
+  </template>
+  <template name="cael-grid-laravel" value="final class $V1$Grid&#10;{&#10;    public static function make(): \Caelrik\Ui\Components\Grid&#10;    {&#10;        return \Caelrik\Ui\Components\Grid::make('$V2$')&#10;            -&gt;caption('$V3$')&#10;            -&gt;url(route('$V2$.data'))&#10;            -&gt;column('id', 'ID', fn (\Caelrik\Ui\Components\Grid\Column $$c) =&gt; $$c-&gt;searchable(false))&#10;            -&gt;column('$V4$');$END$&#10;    }&#10;}&#10;&#10;// In the controller of route('$V2$.data'):&#10;// public function data(Request $$request): JsonResponse&#10;// {&#10;//     $$this-&gt;authorize('viewAny', $V1$::class);&#10;//     return response()-&gt;json($V1$Grid::make()-&gt;respond(new \Caelrik\Ui\Adapters\Laravel\EloquentDataSource($V1$::query()), $$request-&gt;query()));&#10;// }" description="Laravel: Grid class with its data endpoint (EloquentDataSource)" toReformat="true" toShortenFQNames="true">
+    <variable name="V1" expression="" defaultValue="&quot;Product&quot;" alwaysStopAt="true" />
+    <variable name="V2" expression="" defaultValue="&quot;products&quot;" alwaysStopAt="true" />
+    <variable name="V3" expression="" defaultValue="&quot;Products&quot;" alwaysStopAt="true" />
+    <variable name="V4" expression="" defaultValue="&quot;name&quot;" alwaysStopAt="true" />
+    <context>
+      <option name="PHP" value="true" />
+    </context>
+  </template>
+  <template name="cael-grid-respond" value="return response()-&gt;json($$$V1$-&gt;respond(new $V2$($V3$), $$request-&gt;query()));$END$" description="Grid data endpoint: respond() with a data source" toReformat="true" toShortenFQNames="true">
+    <variable name="V1" expression="" defaultValue="&quot;grid&quot;" alwaysStopAt="true" />
+    <variable name="V2" expression="enum(&quot;EloquentDataSource&quot;,&quot;DoctrineDataSource&quot;,&quot;ArrayDataSource&quot;)" defaultValue="&quot;EloquentDataSource&quot;" alwaysStopAt="true" />
+    <variable name="V3" expression="" defaultValue="&quot;$query&quot;" alwaysStopAt="true" />
+    <context>
+      <option name="PHP" value="true" />
+    </context>
+  </template>
+  <template name="cael-column" value="-&gt;column('$V1$', '$V2$', fn (\Caelrik\Ui\Components\Grid\Column $$c) =&gt; $$c-&gt;$V3$)$END$" description="Grid column with a configuration callback" toReformat="true" toShortenFQNames="true">
+    <variable name="V1" expression="" defaultValue="&quot;field&quot;" alwaysStopAt="true" />
+    <variable name="V2" expression="" defaultValue="&quot;Title&quot;" alwaysStopAt="true" />
+    <variable name="V3" expression="enum(&quot;searchable(false)&quot;,&quot;sortable(false)&quot;,&quot;hidden()&quot;,&quot;className('text-end')&quot;,&quot;width('8rem')&quot;)" defaultValue="&quot;searchable(false)&quot;" alwaysStopAt="true" />
+    <context>
+      <option name="PHP" value="true" />
+    </context>
+  </template>
+  <template name="cael-chart-rows" value="$$$V1$ = \Caelrik\Ui\Components\Chart::make('$V2$')&#10;    -&gt;type('$V3$')&#10;    -&gt;title('$V4$')&#10;    -&gt;fromRows($V5$, '$V6$', ['$V7$' =&gt; '$V8$']);$END$" description="Chart from database rows" toReformat="true" toShortenFQNames="true">
+    <variable name="V1" expression="" defaultValue="&quot;chart&quot;" alwaysStopAt="true" />
+    <variable name="V2" expression="" defaultValue="&quot;sales&quot;" alwaysStopAt="true" />
+    <variable name="V3" expression="enum(&quot;bar&quot;,&quot;line&quot;,&quot;pie&quot;,&quot;doughnut&quot;,&quot;area&quot;,&quot;scatter&quot;,&quot;radar&quot;)" defaultValue="&quot;bar&quot;" alwaysStopAt="true" />
+    <variable name="V4" expression="" defaultValue="&quot;Sales&quot;" alwaysStopAt="true" />
+    <variable name="V5" expression="" defaultValue="&quot;$rows&quot;" alwaysStopAt="true" />
+    <variable name="V6" expression="" defaultValue="&quot;label&quot;" alwaysStopAt="true" />
+    <variable name="V7" expression="" defaultValue="&quot;total&quot;" alwaysStopAt="true" />
+    <variable name="V8" expression="" defaultValue="&quot;Total&quot;" alwaysStopAt="true" />
+    <context>
+      <option name="PHP" value="true" />
+    </context>
+  </template>
+  <template name="cael-chart-url" value="$$$V1$ = \Caelrik\Ui\Components\Chart::make('$V2$')-&gt;type('$V3$')-&gt;title('$V4$')-&gt;url('$V5$');&#10;&#10;// In the $V5$ endpoint, with the same definition:&#10;// return response()-&gt;json(['data' =&gt; $$$V1$-&gt;fromRows($$rows, 'label', ['total' =&gt; 'Total'])-&gt;toData()]);$END$" description="Chart that loads its data from a URL, and its endpoint" toReformat="true" toShortenFQNames="true">
+    <variable name="V1" expression="" defaultValue="&quot;chart&quot;" alwaysStopAt="true" />
+    <variable name="V2" expression="" defaultValue="&quot;sales&quot;" alwaysStopAt="true" />
+    <variable name="V3" expression="" defaultValue="&quot;bar&quot;" alwaysStopAt="true" />
+    <variable name="V4" expression="" defaultValue="&quot;Sales&quot;" alwaysStopAt="true" />
+    <variable name="V5" expression="" defaultValue="&quot;/sales/stats&quot;" alwaysStopAt="true" />
+    <context>
+      <option name="PHP" value="true" />
+    </context>
+  </template>
+  <template name="cael-form-full" value="$$$V1$ = \Caelrik\Ui\Components\Form::make('$V2$')&#10;    -&gt;action('$V3$')&#10;    -&gt;csrf($V4$)&#10;    -&gt;add(&#10;        \Caelrik\Ui\Components\Form\Field::text('$V5$', '$V6$')-&gt;required(),&#10;        \Caelrik\Ui\Components\Form\Field::email('$V7$', '$V8$')-&gt;required(),&#10;        \Caelrik\Ui\Components\Form\Field::textarea('$V9$', '$V10$')-&gt;maxLength(2000),&#10;    )&#10;    -&gt;submit('$V11$')&#10;    -&gt;errors($$errors ?? [])&#10;    -&gt;values($$values ?? []);$END$" description="Form with fields, CSRF, errors and values" toReformat="true" toShortenFQNames="true">
+    <variable name="V1" expression="" defaultValue="&quot;form&quot;" alwaysStopAt="true" />
+    <variable name="V2" expression="" defaultValue="&quot;contact&quot;" alwaysStopAt="true" />
+    <variable name="V3" expression="" defaultValue="&quot;/contact&quot;" alwaysStopAt="true" />
+    <variable name="V4" expression="" defaultValue="&quot;csrf_token()&quot;" alwaysStopAt="true" />
+    <variable name="V5" expression="" defaultValue="&quot;name&quot;" alwaysStopAt="true" />
+    <variable name="V6" expression="" defaultValue="&quot;Name&quot;" alwaysStopAt="true" />
+    <variable name="V7" expression="" defaultValue="&quot;email&quot;" alwaysStopAt="true" />
+    <variable name="V8" expression="" defaultValue="&quot;E-mail&quot;" alwaysStopAt="true" />
+    <variable name="V9" expression="" defaultValue="&quot;message&quot;" alwaysStopAt="true" />
+    <variable name="V10" expression="" defaultValue="&quot;Message&quot;" alwaysStopAt="true" />
+    <variable name="V11" expression="" defaultValue="&quot;Send&quot;" alwaysStopAt="true" />
+    <context>
+      <option name="PHP" value="true" />
+    </context>
+  </template>
+  <template name="cael-field" value="\Caelrik\Ui\Components\Form\Field::$V1$('$V2$', '$V3$')$V4$$END$" description="Form field" toReformat="true" toShortenFQNames="true">
+    <variable name="V1" expression="enum(&quot;text&quot;,&quot;email&quot;,&quot;password&quot;,&quot;number&quot;,&quot;tel&quot;,&quot;date&quot;,&quot;datetime&quot;,&quot;time&quot;,&quot;textarea&quot;,&quot;editor&quot;,&quot;markdown&quot;,&quot;code&quot;,&quot;checkbox&quot;,&quot;switch&quot;,&quot;color&quot;,&quot;range&quot;,&quot;rating&quot;,&quot;otp&quot;,&quot;signature&quot;,&quot;file&quot;,&quot;keyValue&quot;)" defaultValue="&quot;text&quot;" alwaysStopAt="true" />
+    <variable name="V2" expression="" defaultValue="&quot;name&quot;" alwaysStopAt="true" />
+    <variable name="V3" expression="" defaultValue="&quot;Label&quot;" alwaysStopAt="true" />
+    <variable name="V4" expression="" defaultValue="&quot;-&gt;required()&quot;" alwaysStopAt="true" />
+    <context>
+      <option name="PHP" value="true" />
+    </context>
+  </template>
+  <template name="cael-field-select" value="\Caelrik\Ui\Components\Form\Field::select('$V1$', [$V2$], '$V3$')-&gt;searchable()$END$" description="Select field, with choices or a remote search" toReformat="true" toShortenFQNames="true">
+    <variable name="V1" expression="" defaultValue="&quot;country&quot;" alwaysStopAt="true" />
+    <variable name="V2" expression="" defaultValue="&quot;'cd' =&gt; 'DR Congo', 'rw' =&gt; 'Rwanda'&quot;" alwaysStopAt="true" />
+    <variable name="V3" expression="" defaultValue="&quot;Country&quot;" alwaysStopAt="true" />
+    <context>
+      <option name="PHP" value="true" />
+    </context>
+  </template>
+  <template name="cael-field-upload" value="\Caelrik\Ui\Components\Form\Field::file('$V1$', '$V2$')&#10;    -&gt;upload('$V3$')&#10;    -&gt;rules(\Caelrik\Ui\Upload\UploadRules::$V4$()-&gt;maxSize('$V5$'))$END$" description="File field uploading through FilePond, with its rules" toReformat="true" toShortenFQNames="true">
+    <variable name="V1" expression="" defaultValue="&quot;photo&quot;" alwaysStopAt="true" />
+    <variable name="V2" expression="" defaultValue="&quot;Photo&quot;" alwaysStopAt="true" />
+    <variable name="V3" expression="" defaultValue="&quot;/uploads/photo&quot;" alwaysStopAt="true" />
+    <variable name="V4" expression="enum(&quot;images&quot;,&quot;documents&quot;)" defaultValue="&quot;images&quot;" alwaysStopAt="true" />
+    <variable name="V5" expression="" defaultValue="&quot;5M&quot;" alwaysStopAt="true" />
+    <context>
+      <option name="PHP" value="true" />
+    </context>
+  </template>
+  <template name="cael-upload-endpoint" value="$$handler = new \Caelrik\Ui\Upload\UploadHandler(\Caelrik\Ui\Upload\UploadRules::$V1$(), $V2$);&#10;&#10;if ($$_SERVER['REQUEST_METHOD'] === 'DELETE') {&#10;    $$handler-&gt;revert(trim((string) file_get_contents('php://input')));&#10;    exit;&#10;}&#10;&#10;header('Content-Type: text/plain');&#10;try {&#10;    $$files = \Caelrik\Ui\Upload\UploadedFile::fromGlobals(current($$_FILES) ?: []);&#10;    echo $$handler-&gt;process($$files[0]);&#10;} catch (\Caelrik\Ui\Upload\UploadException $$e) {&#10;    http_response_code(422);&#10;    echo $$e-&gt;getMessage();&#10;}$END$" description="Upload endpoint: process() on POST, revert() on DELETE" toReformat="true" toShortenFQNames="true">
+    <variable name="V1" expression="enum(&quot;images&quot;,&quot;documents&quot;)" defaultValue="&quot;images&quot;" alwaysStopAt="true" />
+    <variable name="V2" expression="" defaultValue="&quot;__DIR__ . '/../storage/uploads-tmp'&quot;" alwaysStopAt="true" />
+    <context>
+      <option name="PHP" value="true" />
+    </context>
+  </template>
+  <template name="cael-editor-sanitize" value="$$$V1$ = \Caelrik\Ui\Support\EditorHtml::sanitize($V2$);$END$" description="Sanitize rich text editor HTML before storing it" toReformat="true" toShortenFQNames="true">
+    <variable name="V1" expression="" defaultValue="&quot;body&quot;" alwaysStopAt="true" />
+    <variable name="V2" expression="" defaultValue="&quot;$request-&gt;input('body')&quot;" alwaysStopAt="true" />
+    <context>
+      <option name="PHP" value="true" />
+    </context>
+  </template>
+  <template name="cael-modal-form" value="$$$V1$ = \Caelrik\Ui\Components\Modal::make('$V2$')&#10;    -&gt;title('$V3$')&#10;    -&gt;body($$$V4$)&#10;    -&gt;cancelButton()&#10;    -&gt;button('$V5$', 'primary', false, ['type' =&gt; 'submit', 'form' =&gt; $$$V4$-&gt;getId()])&#10;    -&gt;open($$errors !== []);$END$" description="Modal holding a form, reopened on server errors" toReformat="true" toShortenFQNames="true">
+    <variable name="V1" expression="" defaultValue="&quot;modal&quot;" alwaysStopAt="true" />
+    <variable name="V2" expression="" defaultValue="&quot;edit-user&quot;" alwaysStopAt="true" />
+    <variable name="V3" expression="" defaultValue="&quot;Edit user&quot;" alwaysStopAt="true" />
+    <variable name="V4" expression="" defaultValue="&quot;form&quot;" alwaysStopAt="true" />
+    <variable name="V5" expression="" defaultValue="&quot;Save&quot;" alwaysStopAt="true" />
+    <context>
+      <option name="PHP" value="true" />
+    </context>
+  </template>
+  <template name="cael-notify-flash" value="$$notifications = \Caelrik\Ui\Components\Notification::make()-&gt;fromFlash($V1$);$END$" description="Notifications from flash messages (Post/Redirect/Get)" toReformat="true" toShortenFQNames="true">
+    <variable name="V1" expression="enum(&quot;session()-&gt;only(['success', 'error', 'warning', 'info'])&quot;,&quot;$session-&gt;getFlashBag()-&gt;all()&quot;,&quot;$_SESSION['flash'] ?? []&quot;)" defaultValue="&quot;session()-&gt;only(['success', 'error', 'warning', 'info'])&quot;" alwaysStopAt="true" />
+    <context>
+      <option name="PHP" value="true" />
+    </context>
+  </template>
+  <template name="cael-scheduler-crud" value="$$$V1$ = \Caelrik\Ui\Components\Scheduler::make('$V2$')&#10;    -&gt;url('$V3$')&#10;    -&gt;createUrl('$V3$/create')&#10;    -&gt;updateUrl('$V3$/update')&#10;    -&gt;deleteUrl('$V3$/delete')&#10;    -&gt;csrf($V4$)&#10;    -&gt;views('$V5$', 'timeGridWeek', 'listWeek');$END$" description="Scheduler with its event endpoints" toReformat="true" toShortenFQNames="true">
+    <variable name="V1" expression="" defaultValue="&quot;scheduler&quot;" alwaysStopAt="true" />
+    <variable name="V2" expression="" defaultValue="&quot;meetings&quot;" alwaysStopAt="true" />
+    <variable name="V3" expression="" defaultValue="&quot;/meetings/events&quot;" alwaysStopAt="true" />
+    <variable name="V4" expression="" defaultValue="&quot;csrf_token()&quot;" alwaysStopAt="true" />
+    <variable name="V5" expression="" defaultValue="&quot;dayGridMonth&quot;" alwaysStopAt="true" />
+    <context>
+      <option name="PHP" value="true" />
+    </context>
+  </template>
+  <template name="cael-scheduler-respond" value="try {&#10;    return response()-&gt;json($$$V1$-&gt;respond(new $V2$($V3$), $$request-&gt;query()));&#10;} catch (\InvalidArgumentException $$e) {&#10;    return response()-&gt;json(['error' =&gt; $$e-&gt;getMessage()], 400);&#10;}$END$" description="Scheduler events endpoint (400 on an invalid range)" toReformat="true" toShortenFQNames="true">
+    <variable name="V1" expression="" defaultValue="&quot;scheduler&quot;" alwaysStopAt="true" />
+    <variable name="V2" expression="enum(&quot;EloquentEventSource&quot;,&quot;DoctrineEventSource&quot;,&quot;ArrayEventSource&quot;)" defaultValue="&quot;EloquentEventSource&quot;" alwaysStopAt="true" />
+    <variable name="V3" expression="" defaultValue="&quot;$query&quot;" alwaysStopAt="true" />
+    <context>
+      <option name="PHP" value="true" />
+    </context>
+  </template>
+  <template name="cael-tabs-full" value="$$$V1$ = \Caelrik\Ui\Components\Tabs::make('$V2$')&#10;    -&gt;label('$V3$')&#10;    -&gt;tab('$V4$', '$V5$', $V6$)&#10;    -&gt;tab('$V7$', '$V8$', $V9$)&#10;    -&gt;rememberInHash();$END$" description="Tabs" toReformat="true" toShortenFQNames="true">
+    <variable name="V1" expression="" defaultValue="&quot;tabs&quot;" alwaysStopAt="true" />
+    <variable name="V2" expression="" defaultValue="&quot;settings&quot;" alwaysStopAt="true" />
+    <variable name="V3" expression="" defaultValue="&quot;Settings&quot;" alwaysStopAt="true" />
+    <variable name="V4" expression="" defaultValue="&quot;profile&quot;" alwaysStopAt="true" />
+    <variable name="V5" expression="" defaultValue="&quot;Profile&quot;" alwaysStopAt="true" />
+    <variable name="V6" expression="" defaultValue="&quot;$profileHtml&quot;" alwaysStopAt="true" />
+    <variable name="V7" expression="" defaultValue="&quot;security&quot;" alwaysStopAt="true" />
+    <variable name="V8" expression="" defaultValue="&quot;Security&quot;" alwaysStopAt="true" />
+    <variable name="V9" expression="" defaultValue="&quot;$securityHtml&quot;" alwaysStopAt="true" />
+    <context>
+      <option name="PHP" value="true" />
+    </context>
+  </template>
+  <template name="cael-filemanager-connector" value="\Caelrik\Ui\FileManager\FileManagerConnector::run(&#10;    \Caelrik\Ui\FileManager\FileManagerConfig::local($V1$, \Caelrik\Ui\Upload\UploadRules::$V2$()),&#10;    authorized: $V3$,&#10;);$END$" description="File manager connector (GET and POST), with a real authorization check" toReformat="true" toShortenFQNames="true">
+    <variable name="V1" expression="" defaultValue="&quot;storage_path('app/files')&quot;" alwaysStopAt="true" />
+    <variable name="V2" expression="enum(&quot;documents&quot;,&quot;images&quot;)" defaultValue="&quot;documents&quot;" alwaysStopAt="true" />
+    <variable name="V3" expression="" defaultValue="&quot;$user?-&gt;can('manage-files') ?? false&quot;" alwaysStopAt="true" />
+    <context>
+      <option name="PHP" value="true" />
+    </context>
+  </template>
+  <template name="cael-theme" value="$$theme = \Caelrik\Ui\Theme\Theme::preset('bootstrap')&#10;    -&gt;name('$V1$')&#10;    -&gt;color('light', 'primary', '$V2$')&#10;    -&gt;color('dark', 'primary', '$V3$')&#10;    -&gt;radius($V4$);&#10;file_put_contents($V5$, $$theme-&gt;toCss());$END$" description="Custom theme from the Bootstrap preset" toReformat="true" toShortenFQNames="true">
+    <variable name="V1" expression="" defaultValue="&quot;Acme&quot;" alwaysStopAt="true" />
+    <variable name="V2" expression="" defaultValue="&quot;#0b5394&quot;" alwaysStopAt="true" />
+    <variable name="V3" expression="" defaultValue="&quot;#6fa8dc&quot;" alwaysStopAt="true" />
+    <variable name="V4" expression="" defaultValue="&quot;0.5&quot;" alwaysStopAt="true" />
+    <variable name="V5" expression="" defaultValue="&quot;'public/css/acme.css'&quot;" alwaysStopAt="true" />
+    <context>
+      <option name="PHP" value="true" />
+    </context>
+  </template>
+  <template name="cael-assets" value="&lt;?= \Caelrik\Ui\Assets::tags($V1$$V2$) ?&gt;$END$" description="Plain PHP: Caelrik stylesheet and script tags" toReformat="true" toShortenFQNames="true">
+    <variable name="V1" expression="enum(&quot;'/assets'&quot;,&quot;CaelrikUiAssets::cdnUrl()&quot;)" defaultValue="&quot;'/assets'&quot;" alwaysStopAt="true" />
+    <variable name="V2" expression="" defaultValue="&quot;, customTheme: '/css/acme.css'&quot;" alwaysStopAt="true" />
+    <context>
+      <option name="PHP" value="true" />
+    </context>
+  </template>
+  <template name="cael-registry" value="$$registry = \Caelrik\Ui\ComponentRegistry::withDefaults()-&gt;register($V1$::class);$END$" description="Component registry with your own component" toReformat="true" toShortenFQNames="true">
+    <variable name="V1" expression="" defaultValue="&quot;MyWidget&quot;" alwaysStopAt="true" />
+    <context>
+      <option name="PHP" value="true" />
+    </context>
+  </template>
+  <template name="cael-component-class" value="final class $V1$ extends \Caelrik\Ui\Component&#10;{&#10;    public static function name(): string&#10;    {&#10;        return '$V2$';&#10;    }&#10;&#10;    public function toArray(): array&#10;    {&#10;        return [$V3$];&#10;    }&#10;&#10;    public function render(): string&#10;    {&#10;        return '&lt;div ' . \Caelrik\Ui\Support\Html::attributes($$this-&gt;rootAttributes(['$V2$'])) . '&gt;$END$&lt;/div&gt;';&#10;    }&#10;}&#10;&#10;// In the browser: Caelrik.register('$V2$', (element, options) =&gt; { … });" description="A new Caelrik component class" toReformat="true" toShortenFQNames="true">
+    <variable name="V1" expression="" defaultValue="&quot;MyWidget&quot;" alwaysStopAt="true" />
+    <variable name="V2" expression="" defaultValue="&quot;my-widget&quot;" alwaysStopAt="true" />
+    <variable name="V3" expression="" defaultValue="" alwaysStopAt="true" />
+    <context>
+      <option name="PHP" value="true" />
+    </context>
+  </template>
+  <template name="cael" value="&lt;x-caelrik :component=&quot;$$$V1$&quot; /&gt;$END$" description="Render a Caelrik component" toReformat="false" toShortenFQNames="true">
+    <variable name="V1" expression="" defaultValue="&quot;grid&quot;" alwaysStopAt="true" />
+    <context>
+      <option name="HTML" value="true" />
+      <option name="HTML_TEXT" value="true" />
+    </context>
+  </template>
+  <template name="cael-assets-blade" value="&lt;x-caelrik-assets$V1$ /&gt;$END$" description="Caelrik stylesheet and scripts (load Bootstrap before)" toReformat="false" toShortenFQNames="true">
+    <variable name="V1" expression="" defaultValue="&quot; custom-theme=\&quot;/css/acme.css\&quot;&quot;" alwaysStopAt="true" />
+    <context>
+      <option name="HTML" value="true" />
+      <option name="HTML_TEXT" value="true" />
+    </context>
+  </template>
+  <template name="cael-assets-cdn" value="&lt;x-caelrik-assets :base-url=&quot;Caelrik\Ui\Assets::cdnUrl()&quot; /&gt;$END$" description="Caelrik assets from the jsDelivr CDN" toReformat="false" toShortenFQNames="true">
+    <context>
+      <option name="HTML" value="true" />
+      <option name="HTML_TEXT" value="true" />
+    </context>
+  </template>
+  <template name="cael-layout" value="&lt;!DOCTYPE html&gt;&#10;&lt;html lang=&quot;{{ str_replace('_', '-', app()-&gt;getLocale()) }}&quot; data-bs-theme=&quot;$V1$&quot;&gt;&#10;&lt;head&gt;&#10;    &lt;meta charset=&quot;utf-8&quot;&gt;&#10;    &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;&#10;    &lt;title&gt;$V2$&lt;/title&gt;&#10;    &lt;link rel=&quot;stylesheet&quot; href=&quot;https://cdn.jsdelivr.net/npm/bootstrap@5.3/dist/css/bootstrap.min.css&quot;&gt;&#10;    &lt;x-caelrik-assets /&gt;&#10;&lt;/head&gt;&#10;&lt;body&gt;&#10;    &lt;x-caelrik :component=&quot;Caelrik\Ui\Components\Notification::make()-&gt;fromFlash(session()-&gt;only(['success', 'error']))&quot; /&gt;&#10;    $END$@yield('content')&#10;    &lt;script src=&quot;https://cdn.jsdelivr.net/npm/bootstrap@5.3/dist/js/bootstrap.bundle.min.js&quot;&gt;&lt;/script&gt;&#10;&lt;/body&gt;&#10;&lt;/html&gt;" description="Layout with Bootstrap, Caelrik assets and notifications" toReformat="false" toShortenFQNames="true">
+    <variable name="V1" expression="enum(&quot;light&quot;,&quot;dark&quot;)" defaultValue="&quot;light&quot;" alwaysStopAt="true" />
+    <variable name="V2" expression="" defaultValue="&quot;@yield('title')&quot;" alwaysStopAt="true" />
+    <context>
+      <option name="HTML" value="true" />
+      <option name="HTML_TEXT" value="true" />
+    </context>
+  </template>
+  <template name="cael-twig" value="{{ caelrik($V1$) }}$END$" description="Render a Caelrik component" toReformat="false" toShortenFQNames="true">
+    <variable name="V1" expression="" defaultValue="&quot;grid&quot;" alwaysStopAt="true" />
+    <context>
+      <option name="Twig" value="true" />
+    </context>
+  </template>
+  <template name="cael-assets-twig" value="{{ caelrik_assets($V1$) }}$END$" description="Caelrik stylesheet and scripts (load Bootstrap before)" toReformat="false" toShortenFQNames="true">
+    <variable name="V1" expression="" defaultValue="&quot;customTheme: '/css/acme.css'&quot;" alwaysStopAt="true" />
+    <context>
+      <option name="Twig" value="true" />
+    </context>
+  </template>
+  <template name="cael-notify" value="Caelrik.notify('$V1$', '$V2$');$END$" description="Caelrik.notify" toReformat="false" toShortenFQNames="true">
+    <variable name="V1" expression="enum(&quot;success&quot;,&quot;info&quot;,&quot;warning&quot;,&quot;danger&quot;)" defaultValue="&quot;success&quot;" alwaysStopAt="true" />
+    <variable name="V2" expression="" defaultValue="&quot;Saved.&quot;" alwaysStopAt="true" />
+    <context>
+      <option name="JAVA_SCRIPT" value="true" />
+      <option name="TypeScript" value="true" />
+    </context>
+  </template>
+  <template name="cael-register" value="Caelrik.register('$V1$', (element, options) =&gt; {&#10;  $END$&#10;});" description="Register a component's browser initializer" toReformat="false" toShortenFQNames="true">
+    <variable name="V1" expression="" defaultValue="&quot;my-widget&quot;" alwaysStopAt="true" />
+    <context>
+      <option name="JAVA_SCRIPT" value="true" />
+      <option name="TypeScript" value="true" />
+    </context>
+  </template>
+  <template name="cael-update-chart" value="Caelrik.updateChart('$V1$', { labels: [$V2$], datasets: [{ label: '$V3$', data: [$V4$] }] });$END$" description="Give a chart new data" toReformat="false" toShortenFQNames="true">
+    <variable name="V1" expression="" defaultValue="&quot;sales&quot;" alwaysStopAt="true" />
+    <variable name="V2" expression="" defaultValue="" alwaysStopAt="true" />
+    <variable name="V3" expression="" defaultValue="&quot;Sales&quot;" alwaysStopAt="true" />
+    <variable name="V4" expression="" defaultValue="" alwaysStopAt="true" />
+    <context>
+      <option name="JAVA_SCRIPT" value="true" />
+      <option name="TypeScript" value="true" />
+    </context>
+  </template>
+</templateSet>

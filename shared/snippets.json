@@ -1,0 +1,386 @@
+{
+  "$comment": "One source for both IDEs. Body in VS Code snippet syntax: $1, ${1:default}, ${1|a,b|}, $0; a literal $ is \\$. `uses` are imported when the snippet is inserted. shared/build.mjs adds one snippet per component (cael-<name>) from caelrik.json.",
+  "snippets": [
+    {
+      "prefix": "cael-grid-full",
+      "scope": "php",
+      "description": "Grid with server-side data, columns and export",
+      "uses": ["Caelrik\\Ui\\Components\\Grid", "Caelrik\\Ui\\Components\\Grid\\Column"],
+      "body": [
+        "\\$${1:grid} = Grid::make('${2:users}')",
+        "    ->caption('${3:Users}')",
+        "    ->url('${4:/users/data}')",
+        "    ->column('${5:name}')",
+        "    ->column('${6:email}', '${7:E-mail}')",
+        "    ->column('${8:created_at}', '${9:Created}', fn (Column \\$c) => \\$c->searchable(false))",
+        "    ->export('copy', 'csv', 'print');$0"
+      ]
+    },
+    {
+      "prefix": "cael-grid-laravel",
+      "scope": "php",
+      "description": "Laravel: Grid class with its data endpoint (EloquentDataSource)",
+      "uses": ["Caelrik\\Ui\\Components\\Grid", "Caelrik\\Ui\\Components\\Grid\\Column", "Caelrik\\Ui\\Adapters\\Laravel\\EloquentDataSource"],
+      "body": [
+        "final class ${1:Product}Grid",
+        "{",
+        "    public static function make(): Grid",
+        "    {",
+        "        return Grid::make('${2:products}')",
+        "            ->caption('${3:Products}')",
+        "            ->url(route('${2:products}.data'))",
+        "            ->column('id', 'ID', fn (Column \\$c) => \\$c->searchable(false))",
+        "            ->column('${4:name}');$0",
+        "    }",
+        "}",
+        "",
+        "// In the controller of route('${2:products}.data'):",
+        "// public function data(Request \\$request): JsonResponse",
+        "// {",
+        "//     \\$this->authorize('viewAny', ${1:Product}::class);",
+        "//     return response()->json(${1:Product}Grid::make()->respond(new EloquentDataSource(${1:Product}::query()), \\$request->query()));",
+        "// }"
+      ]
+    },
+    {
+      "prefix": "cael-grid-respond",
+      "scope": "php",
+      "description": "Grid data endpoint: respond() with a data source",
+      "uses": [],
+      "body": [
+        "return response()->json(\\$${1:grid}->respond(new ${2|EloquentDataSource,DoctrineDataSource,ArrayDataSource|}(${3:\\$query}), \\$request->query()));$0"
+      ]
+    },
+    {
+      "prefix": "cael-column",
+      "scope": "php",
+      "description": "Grid column with a configuration callback",
+      "uses": ["Caelrik\\Ui\\Components\\Grid\\Column"],
+      "body": [
+        "->column('${1:field}', '${2:Title}', fn (Column \\$c) => \\$c->${3|searchable(false),sortable(false),hidden(),className('text-end'),width('8rem')|})$0"
+      ]
+    },
+    {
+      "prefix": "cael-chart-rows",
+      "scope": "php",
+      "description": "Chart from database rows",
+      "uses": ["Caelrik\\Ui\\Components\\Chart"],
+      "body": [
+        "\\$${1:chart} = Chart::make('${2:sales}')",
+        "    ->type('${3|bar,line,pie,doughnut,area,scatter,radar|}')",
+        "    ->title('${4:Sales}')",
+        "    ->fromRows(${5:\\$rows}, '${6:label}', ['${7:total}' => '${8:Total}']);$0"
+      ]
+    },
+    {
+      "prefix": "cael-chart-url",
+      "scope": "php",
+      "description": "Chart that loads its data from a URL, and its endpoint",
+      "uses": ["Caelrik\\Ui\\Components\\Chart"],
+      "body": [
+        "\\$${1:chart} = Chart::make('${2:sales}')->type('${3:bar}')->title('${4:Sales}')->url('${5:/sales/stats}');",
+        "",
+        "// In the ${5:/sales/stats} endpoint, with the same definition:",
+        "// return response()->json(['data' => \\$${1:chart}->fromRows(\\$rows, 'label', ['total' => 'Total'])->toData()]);$0"
+      ]
+    },
+    {
+      "prefix": "cael-form-full",
+      "scope": "php",
+      "description": "Form with fields, CSRF, errors and values",
+      "uses": ["Caelrik\\Ui\\Components\\Form", "Caelrik\\Ui\\Components\\Form\\Field"],
+      "body": [
+        "\\$${1:form} = Form::make('${2:contact}')",
+        "    ->action('${3:/contact}')",
+        "    ->csrf(${4:csrf_token()})",
+        "    ->add(",
+        "        Field::text('${5:name}', '${6:Name}')->required(),",
+        "        Field::email('${7:email}', '${8:E-mail}')->required(),",
+        "        Field::textarea('${9:message}', '${10:Message}')->maxLength(2000),",
+        "    )",
+        "    ->submit('${11:Send}')",
+        "    ->errors(\\$errors ?? [])",
+        "    ->values(\\$values ?? []);$0"
+      ]
+    },
+    {
+      "prefix": "cael-field",
+      "scope": "php",
+      "description": "Form field",
+      "uses": ["Caelrik\\Ui\\Components\\Form\\Field"],
+      "body": [
+        "Field::${1|text,email,password,number,tel,date,datetime,time,textarea,editor,markdown,code,checkbox,switch,color,range,rating,otp,signature,file,keyValue|}('${2:name}', '${3:Label}')${4:->required()}$0"
+      ]
+    },
+    {
+      "prefix": "cael-field-select",
+      "scope": "php",
+      "description": "Select field, with choices or a remote search",
+      "uses": ["Caelrik\\Ui\\Components\\Form\\Field"],
+      "body": [
+        "Field::select('${1:country}', [${2:'cd' => 'DR Congo', 'rw' => 'Rwanda'}], '${3:Country}')->searchable()$0"
+      ]
+    },
+    {
+      "prefix": "cael-field-upload",
+      "scope": "php",
+      "description": "File field uploading through FilePond, with its rules",
+      "uses": ["Caelrik\\Ui\\Components\\Form\\Field", "Caelrik\\Ui\\Upload\\UploadRules"],
+      "body": [
+        "Field::file('${1:photo}', '${2:Photo}')",
+        "    ->upload('${3:/uploads/photo}')",
+        "    ->rules(UploadRules::${4|images,documents|}()->maxSize('${5:5M}'))$0"
+      ]
+    },
+    {
+      "prefix": "cael-upload-endpoint",
+      "scope": "php",
+      "description": "Upload endpoint: process() on POST, revert() on DELETE",
+      "uses": ["Caelrik\\Ui\\Upload\\UploadHandler", "Caelrik\\Ui\\Upload\\UploadRules", "Caelrik\\Ui\\Upload\\UploadedFile", "Caelrik\\Ui\\Upload\\UploadException"],
+      "body": [
+        "\\$handler = new UploadHandler(UploadRules::${1|images,documents|}(), ${2:__DIR__ . '/../storage/uploads-tmp'});",
+        "",
+        "if (\\$_SERVER['REQUEST_METHOD'] === 'DELETE') {",
+        "    \\$handler->revert(trim((string) file_get_contents('php://input')));",
+        "    exit;",
+        "}",
+        "",
+        "header('Content-Type: text/plain');",
+        "try {",
+        "    \\$files = UploadedFile::fromGlobals(current(\\$_FILES) ?: []);",
+        "    echo \\$handler->process(\\$files[0]);",
+        "} catch (UploadException \\$e) {",
+        "    http_response_code(422);",
+        "    echo \\$e->getMessage();",
+        "}$0"
+      ]
+    },
+    {
+      "prefix": "cael-editor-sanitize",
+      "scope": "php",
+      "description": "Sanitize rich text editor HTML before storing it",
+      "uses": ["Caelrik\\Ui\\Support\\EditorHtml"],
+      "body": [
+        "\\$${1:body} = EditorHtml::sanitize(${2:\\$request->input('body')});$0"
+      ]
+    },
+    {
+      "prefix": "cael-modal-form",
+      "scope": "php",
+      "description": "Modal holding a form, reopened on server errors",
+      "uses": ["Caelrik\\Ui\\Components\\Modal"],
+      "body": [
+        "\\$${1:modal} = Modal::make('${2:edit-user}')",
+        "    ->title('${3:Edit user}')",
+        "    ->body(\\$${4:form})",
+        "    ->cancelButton()",
+        "    ->button('${5:Save}', 'primary', false, ['type' => 'submit', 'form' => \\$${4:form}->getId()])",
+        "    ->open(\\$errors !== []);$0"
+      ]
+    },
+    {
+      "prefix": "cael-notify-flash",
+      "scope": "php",
+      "description": "Notifications from flash messages (Post/Redirect/Get)",
+      "uses": ["Caelrik\\Ui\\Components\\Notification"],
+      "body": [
+        "\\$notifications = Notification::make()->fromFlash(${1|session()->only(['success'\\, 'error'\\, 'warning'\\, 'info']),\\$session->getFlashBag()->all(),\\$_SESSION['flash'] ?? []|});$0"
+      ]
+    },
+    {
+      "prefix": "cael-scheduler-crud",
+      "scope": "php",
+      "description": "Scheduler with its event endpoints",
+      "uses": ["Caelrik\\Ui\\Components\\Scheduler"],
+      "body": [
+        "\\$${1:scheduler} = Scheduler::make('${2:meetings}')",
+        "    ->url('${3:/meetings/events}')",
+        "    ->createUrl('${3:/meetings/events}/create')",
+        "    ->updateUrl('${3:/meetings/events}/update')",
+        "    ->deleteUrl('${3:/meetings/events}/delete')",
+        "    ->csrf(${4:csrf_token()})",
+        "    ->views('${5:dayGridMonth}', 'timeGridWeek', 'listWeek');$0"
+      ]
+    },
+    {
+      "prefix": "cael-scheduler-respond",
+      "scope": "php",
+      "description": "Scheduler events endpoint (400 on an invalid range)",
+      "uses": [],
+      "body": [
+        "try {",
+        "    return response()->json(\\$${1:scheduler}->respond(new ${2|EloquentEventSource,DoctrineEventSource,ArrayEventSource|}(${3:\\$query}), \\$request->query()));",
+        "} catch (\\InvalidArgumentException \\$e) {",
+        "    return response()->json(['error' => \\$e->getMessage()], 400);",
+        "}$0"
+      ]
+    },
+    {
+      "prefix": "cael-tabs-full",
+      "scope": "php",
+      "description": "Tabs",
+      "uses": ["Caelrik\\Ui\\Components\\Tabs"],
+      "body": [
+        "\\$${1:tabs} = Tabs::make('${2:settings}')",
+        "    ->label('${3:Settings}')",
+        "    ->tab('${4:profile}', '${5:Profile}', ${6:\\$profileHtml})",
+        "    ->tab('${7:security}', '${8:Security}', ${9:\\$securityHtml})",
+        "    ->rememberInHash();$0"
+      ]
+    },
+    {
+      "prefix": "cael-filemanager-connector",
+      "scope": "php",
+      "description": "File manager connector (GET and POST), with a real authorization check",
+      "uses": ["Caelrik\\Ui\\FileManager\\FileManagerConnector", "Caelrik\\Ui\\FileManager\\FileManagerConfig", "Caelrik\\Ui\\Upload\\UploadRules"],
+      "body": [
+        "FileManagerConnector::run(",
+        "    FileManagerConfig::local(${1:storage_path('app/files')}, UploadRules::${2|documents,images|}()),",
+        "    authorized: ${3:\\$user?->can('manage-files') ?? false},",
+        ");$0"
+      ]
+    },
+    {
+      "prefix": "cael-theme",
+      "scope": "php",
+      "description": "Custom theme from the Bootstrap preset",
+      "uses": ["Caelrik\\Ui\\Theme\\Theme"],
+      "body": [
+        "\\$theme = Theme::preset('bootstrap')",
+        "    ->name('${1:Acme}')",
+        "    ->color('light', 'primary', '${2:#0b5394}')",
+        "    ->color('dark', 'primary', '${3:#6fa8dc}')",
+        "    ->radius(${4:0.5});",
+        "file_put_contents(${5:'public/css/acme.css'}, \\$theme->toCss());$0"
+      ]
+    },
+    {
+      "prefix": "cael-assets",
+      "scope": "php",
+      "description": "Plain PHP: Caelrik stylesheet and script tags",
+      "uses": ["Caelrik\\Ui\\Assets"],
+      "body": [
+        "<?= Assets::tags(${1|'/assets',Assets::cdnUrl()|}${2:, customTheme: '/css/acme.css'}) ?>$0"
+      ]
+    },
+    {
+      "prefix": "cael-registry",
+      "scope": "php",
+      "description": "Component registry with your own component",
+      "uses": ["Caelrik\\Ui\\ComponentRegistry"],
+      "body": [
+        "\\$registry = ComponentRegistry::withDefaults()->register(${1:MyWidget}::class);$0"
+      ]
+    },
+    {
+      "prefix": "cael-component-class",
+      "scope": "php",
+      "description": "A new Caelrik component class",
+      "uses": ["Caelrik\\Ui\\Component", "Caelrik\\Ui\\Support\\Html"],
+      "body": [
+        "final class ${1:MyWidget} extends Component",
+        "{",
+        "    public static function name(): string",
+        "    {",
+        "        return '${2:my-widget}';",
+        "    }",
+        "",
+        "    public function toArray(): array",
+        "    {",
+        "        return [$3];",
+        "    }",
+        "",
+        "    public function render(): string",
+        "    {",
+        "        return '<div ' . Html::attributes(\\$this->rootAttributes(['${2:my-widget}'])) . '>$0</div>';",
+        "    }",
+        "}",
+        "",
+        "// In the browser: Caelrik.register('${2:my-widget}', (element, options) => { … });"
+      ]
+    },
+    {
+      "prefix": "cael",
+      "scope": "blade",
+      "description": "Render a Caelrik component",
+      "uses": [],
+      "body": ["<x-caelrik :component=\"\\$${1:grid}\" />$0"]
+    },
+    {
+      "prefix": "cael-assets",
+      "scope": "blade",
+      "description": "Caelrik stylesheet and scripts (load Bootstrap before)",
+      "uses": [],
+      "body": ["<x-caelrik-assets${1: custom-theme=\"/css/acme.css\"} />$0"]
+    },
+    {
+      "prefix": "cael-assets-cdn",
+      "scope": "blade",
+      "description": "Caelrik assets from the jsDelivr CDN",
+      "uses": [],
+      "body": ["<x-caelrik-assets :base-url=\"Caelrik\\Ui\\Assets::cdnUrl()\" />$0"]
+    },
+    {
+      "prefix": "cael-layout",
+      "scope": "blade",
+      "description": "Layout with Bootstrap, Caelrik assets and notifications",
+      "uses": [],
+      "body": [
+        "<!DOCTYPE html>",
+        "<html lang=\"{{ str_replace('_', '-', app()->getLocale()) }}\" data-bs-theme=\"${1|light,dark|}\">",
+        "<head>",
+        "    <meta charset=\"utf-8\">",
+        "    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">",
+        "    <title>${2:@yield('title')}</title>",
+        "    <link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/bootstrap@5.3/dist/css/bootstrap.min.css\">",
+        "    <x-caelrik-assets />",
+        "</head>",
+        "<body>",
+        "    <x-caelrik :component=\"Caelrik\\Ui\\Components\\Notification::make()->fromFlash(session()->only(['success', 'error']))\" />",
+        "    $0@yield('content')",
+        "    <script src=\"https://cdn.jsdelivr.net/npm/bootstrap@5.3/dist/js/bootstrap.bundle.min.js\"></script>",
+        "</body>",
+        "</html>"
+      ]
+    },
+    {
+      "prefix": "cael",
+      "scope": "twig",
+      "description": "Render a Caelrik component",
+      "uses": [],
+      "body": ["{{ caelrik(${1:grid}) }}$0"]
+    },
+    {
+      "prefix": "cael-assets",
+      "scope": "twig",
+      "description": "Caelrik stylesheet and scripts (load Bootstrap before)",
+      "uses": [],
+      "body": ["{{ caelrik_assets(${1:customTheme: '/css/acme.css'}) }}$0"]
+    },
+    {
+      "prefix": "cael-notify",
+      "scope": "js",
+      "description": "Caelrik.notify",
+      "uses": [],
+      "body": ["Caelrik.notify('${1|success,info,warning,danger|}', '${2:Saved.}');$0"]
+    },
+    {
+      "prefix": "cael-register",
+      "scope": "js",
+      "description": "Register a component's browser initializer",
+      "uses": [],
+      "body": [
+        "Caelrik.register('${1:my-widget}', (element, options) => {",
+        "  $0",
+        "});"
+      ]
+    },
+    {
+      "prefix": "cael-update-chart",
+      "scope": "js",
+      "description": "Give a chart new data",
+      "uses": [],
+      "body": ["Caelrik.updateChart('${1:sales}', { labels: [${2}], datasets: [{ label: '${3:Sales}', data: [${4}] }] });$0"]
+    }
+  ]
+}

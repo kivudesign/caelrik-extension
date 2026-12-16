@@ -1,0 +1,45 @@
+{
+  "$comment": "Inspections shared by both IDEs, from the rules in Caelrik's AI.md and SECURITY.md. Each pattern runs on the whole file (JavaScript and Java regex: keep to the syntax both share). The named group `target` is what gets highlighted; a fix deletes it or replaces it with `text`. scopes: php (also .blade.php), blade, twig.",
+  "rules": [
+    {
+      "id": "filemanager-authorized-true",
+      "severity": "warning",
+      "scopes": ["php", "blade"],
+      "message": "FileManagerConnector::run() with authorized: true lets anyone browse, upload and delete files. Pass the result of a real permission check.",
+      "patterns": [
+        "FileManagerConnector::run\\((?:[^()]|\\((?:[^()]|\\([^()]*\\))*\\))*?\\bauthorized\\s*:\\s*(?<target>true)\\b",
+        "FileManagerConnector::run\\(\\s*(?:[^(),]|\\((?:[^()]|\\([^()]*\\))*\\))+,\\s*(?<target>true)\\s*[,)]"
+      ]
+    },
+    {
+      "id": "removed-theme",
+      "severity": "error",
+      "scopes": ["php", "blade", "twig"],
+      "message": "The Material and Tailwind looks were removed in Caelrik UI 0.2.0: Caelrik UI is Bootstrap only. Leave the theme out, and make a custom theme (Theme::toCss(), the ThemeBuilder or caelrik-theme) for your colors, radius and font.",
+      "fix": { "title": "Remove the theme argument", "text": "" },
+      "patterns": [
+        "(?:Assets::tags|caelrik_assets)\\((?:[^()]|\\((?:[^()]|\\([^()]*\\))*\\))*?(?<target>,\\s*theme\\s*:\\s*['\"](?:material|tailwind)['\"]|\\btheme\\s*:\\s*['\"](?:material|tailwind)['\"]\\s*,?\\s*)",
+        "<x-caelrik-assets\\b[^>]*?(?<target>\\s+theme\\s*=\\s*[\"'](?:material|tailwind)[\"'])"
+      ]
+    },
+    {
+      "id": "removed-theme-positional",
+      "severity": "error",
+      "scopes": ["php", "blade"],
+      "message": "The Material and Tailwind looks were removed in Caelrik UI 0.2.0: Caelrik UI is Bootstrap only. Use 'bootstrap', and a custom theme for your colors, radius and font.",
+      "fix": { "title": "Use 'bootstrap'", "text": "'bootstrap'" },
+      "patterns": [
+        "Assets::tags\\(\\s*(?:[^(),]|\\((?:[^()]|\\([^()]*\\))*\\))+,\\s*(?:[^(),]|\\((?:[^()]|\\([^()]*\\))*\\))+,\\s*(?<target>['\"](?:material|tailwind)['\"])"
+      ]
+    },
+    {
+      "id": "secret-column",
+      "severity": "warning",
+      "scopes": ["php", "blade"],
+      "message": "A grid sends its columns to the browser, hidden ones too: never declare a secret (password, token, API key) as a column.",
+      "patterns": [
+        "(?:->column|Column::make)\\(\\s*(?<target>['\"](?:password|password_hash|remember_token|api_token|api_key|secret|two_factor_secret|two_factor_recovery_codes)['\"])"
+      ]
+    }
+  ]
+}

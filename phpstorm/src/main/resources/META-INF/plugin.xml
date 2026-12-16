@@ -1,0 +1,74 @@
+<idea-plugin>
+    <id>io.github.kivudesign.caelrik</id>
+    <name>Caelrik UI</name>
+    <vendor url="https://github.com/kivudesign/caelrik">Kivu Design</vendor>
+    <description><![CDATA[
+<p>Support for <a href="https://kivudesign.github.io/caelrik/">Caelrik UI</a>, the accessible, Bootstrap-based
+UI component suite for PHP, Laravel and Symfony.</p>
+<ul>
+  <li><b>Live templates</b> (group Caelrik): <code>cael-grid</code>, <code>cael-chart</code>… one per component, and
+      patterns from the docs: grid and chart endpoints, forms, uploads, modal forms, scheduler, file manager,
+      themes; Blade and Twig tags; the <code>Caelrik.*</code> JavaScript API. Classes are imported.</li>
+  <li><b>Completion</b> of theme tokens, color modes and shadows in <code>Theme</code> calls, of component names in
+      <code>ComponentRegistry</code> calls, and of the <code>window.Caelrik</code> API.</li>
+  <li><b>Inspections</b>: an unconditional <code>FileManagerConnector::run(…, authorized: true)</code>, the Material
+      and Tailwind themes removed in 0.2.0 (with a quick fix), a secret declared as a grid column.</li>
+  <li><b>Theme files</b>: <code>caelrik-theme.json</code> and <code>*.caelrik-theme.json</code> are validated and
+      completed from the theme schema; check their WCAG contrast and build their stylesheet from the editor.</li>
+  <li><b>Tools | Caelrik UI</b>: run the setup check (<code>caelrik:check</code>), publish the assets, create a theme,
+      open the documentation, insert a component; and a <b>Caelrik</b> tool window listing the components.</li>
+</ul>
+]]></description>
+
+    <depends>com.intellij.modules.platform</depends>
+    <depends>com.jetbrains.php</depends>
+    <depends>com.intellij.modules.json</depends>
+
+    <extensions defaultExtensionNs="com.intellij">
+        <defaultLiveTemplates file="/liveTemplates/Caelrik.xml"/>
+        <liveTemplateOptionalProcessor implementation="io.github.kivudesign.caelrik.CaelrikImportProcessor"/>
+        <completion.contributor language="any" implementationClass="io.github.kivudesign.caelrik.CaelrikCompletionContributor"/>
+        <localInspection shortName="CaelrikUi" displayName="Caelrik UI problems" groupName="Caelrik UI"
+                         enabledByDefault="true" level="WARNING"
+                         implementationClass="io.github.kivudesign.caelrik.CaelrikInspection"/>
+        <applicationService serviceImplementation="io.github.kivudesign.caelrik.CaelrikSettings"/>
+        <applicationConfigurable parentId="tools" id="caelrik" displayName="Caelrik UI"
+                                 instance="io.github.kivudesign.caelrik.CaelrikConfigurable"/>
+        <toolWindow id="Caelrik" anchor="right" secondary="true" icon="/META-INF/toolWindow.svg"
+                    factoryClass="io.github.kivudesign.caelrik.CaelrikToolWindowFactory"/>
+        <notificationGroup id="Caelrik UI" displayType="BALLOON"/>
+    </extensions>
+
+    <extensions defaultExtensionNs="JavaScript.JsonSchema">
+        <ProviderFactory implementation="io.github.kivudesign.caelrik.CaelrikThemeSchemaFactory"/>
+    </extensions>
+
+    <actions>
+        <group id="Caelrik.Menu" text="Caelrik UI" popup="true">
+            <add-to-group group-id="ToolsMenu" anchor="last"/>
+            <action id="Caelrik.SetupCheck" class="io.github.kivudesign.caelrik.SetupCheckAction" text="Run Setup Check"
+                    description="Run caelrik:check (Laravel, Symfony) or vendor/bin/caelrik-check"/>
+            <action id="Caelrik.PublishAssets" class="io.github.kivudesign.caelrik.PublishAssetsAction" text="Publish Assets"
+                    description="Publish the Caelrik bundle: vendor:publish (Laravel) or assets:install (Symfony)"/>
+            <separator/>
+            <action id="Caelrik.NewTheme" class="io.github.kivudesign.caelrik.NewThemeAction" text="New Theme File…"
+                    description="Create a theme from the Bootstrap preset"/>
+            <action id="Caelrik.ThemeCheck" class="io.github.kivudesign.caelrik.ThemeCheckAction" text="Check Theme Contrast"
+                    description="Print the WCAG contrast report of this theme"/>
+            <action id="Caelrik.ThemeBuild" class="io.github.kivudesign.caelrik.ThemeBuildAction" text="Build Theme Stylesheet…"
+                    description="Write the stylesheet of this theme"/>
+            <separator/>
+            <action id="Caelrik.InsertComponent" class="io.github.kivudesign.caelrik.InsertComponentAction" text="Insert Component…"
+                    description="Insert a Caelrik component at the caret"/>
+            <action id="Caelrik.OpenDocs" class="io.github.kivudesign.caelrik.OpenDocsAction" text="Open Documentation"
+                    description="Open the documentation of the Caelrik class at the caret, or choose one"/>
+        </group>
+        <group id="Caelrik.ThemeFile">
+            <reference ref="Caelrik.ThemeCheck"/>
+            <reference ref="Caelrik.ThemeBuild"/>
+            <separator/>
+            <add-to-group group-id="ProjectViewPopupMenu" anchor="last"/>
+            <add-to-group group-id="EditorPopupMenu" anchor="last"/>
+        </group>
+    </actions>
+</idea-plugin>
