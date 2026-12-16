@@ -24,10 +24,10 @@ jobs:
     name: Shared data is up to date
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
         with:
-          node-version: 20
+          node-version: 22
       # build.mjs writes every editor's resources from shared/: committed copies must match it.
       - run: node shared/build.mjs
       - name: Check generated files are committed
@@ -45,10 +45,10 @@ jobs:
       run:
         working-directory: vscode
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
         with:
-          node-version: 20
+          node-version: 22
           cache: npm
           cache-dependency-path: vscode/package-lock.json
       - run: npm ci
@@ -58,7 +58,7 @@ jobs:
         run: xvfb-run -a node out/test/integration/run.js
       - name: Package
         run: npx vsce package --out caelrik-ui.vsix
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: vscode-extension
           path: vscode/caelrik-ui.vsix
@@ -71,25 +71,25 @@ jobs:
       run:
         working-directory: phpstorm
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-java@v4
+      - uses: actions/checkout@v7
+      - uses: actions/setup-java@v6
         with:
           distribution: temurin
           java-version: 21
-      - uses: gradle/actions/setup-gradle@v4
+      - uses: gradle/actions/setup-gradle@v6
       # Downloads the PhpStorm of gradle.properties (platformVersion) and builds against it.
       - name: Build and test
         run: ./gradlew buildPlugin test --stacktrace
       - name: Verify plugin compatibility
         if: startsWith(github.ref, 'refs/tags/v') || inputs.verify
         run: ./gradlew verifyPlugin
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         if: always()
         with:
           name: phpstorm-test-reports
           path: phpstorm/build/reports/
           if-no-files-found: ignore
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: phpstorm-plugin
           path: phpstorm/build/distributions/*.zip
@@ -103,7 +103,7 @@ jobs:
     permissions:
       contents: write
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - name: Tag matches both versions
         run: |
           tag="${GITHUB_REF_NAME#v}"
@@ -114,11 +114,11 @@ jobs:
             echo "::error::Tag v$tag must match vscode/package.json ($vscode) and phpstorm/gradle.properties ($phpstorm)."
             exit 1
           fi
-      - uses: actions/download-artifact@v4
+      - uses: actions/download-artifact@v8
         with:
           name: vscode-extension
           path: dist
-      - uses: actions/download-artifact@v4
+      - uses: actions/download-artifact@v8
         with:
           name: phpstorm-plugin
           path: dist
