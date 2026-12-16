@@ -60,6 +60,22 @@ export JAVA_HOME="/c/Program Files/JetBrains/PhpStorm 2025.3.1.1/jbr"
 
 Compatible with PhpStorm 2024.3 and later (`pluginSinceBuild=243`). Run `./gradlew verifyPlugin` before publishing to the JetBrains Marketplace.
 
+## Continuous integration and releases
+
+`.github/workflows/ci.yml` runs on every push to `main` and every pull request:
+
+- **Shared data:** runs `node shared/build.mjs` and fails if the committed files under `vscode/data`, `phpstorm/src/main/resources` and so on differ from its output.
+- **VS Code:** unit tests, the integration tests in a downloaded VS Code, then `vsce package`. The `.vsix` is kept as the run's `vscode-extension` artifact.
+- **PhpStorm:** `./gradlew buildPlugin test` against the PhpStorm of `platformVersion` in `gradle.properties`. The zip is kept as `phpstorm-plugin`, and the test reports as `phpstorm-test-reports`.
+
+To release, set the same version in `vscode/package.json` and `phpstorm/gradle.properties` (`pluginVersion`), commit, then push a tag:
+
+```sh
+git tag v0.1.0 && git push origin v0.1.0
+```
+
+The tag run also runs `./gradlew verifyPlugin`. It then creates a GitHub release with the `.vsix` and the plugin zip attached. It fails if the tag doesn't match both versions. To run the verifier without releasing, start the workflow by hand from the Actions tab and tick *verify*.
+
 ## Publishing
 
 - VS Code Marketplace: `npx vsce publish` (publisher `kivudesign` in `vscode/package.json` must exist). The icon `vscode/images/icon.png` is Caelrik's `site/public/logo.svg` rendered at 256×256; PhpStorm uses the SVG itself as `META-INF/pluginIcon.svg`. Open VSX: `npx ovsx publish`.
