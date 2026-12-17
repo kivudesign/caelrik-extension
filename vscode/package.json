@@ -3,7 +3,7 @@
   "displayName": "Caelrik UI",
   "description": "Snippets, completion, hover docs, inspections, theme tools and setup checks for Caelrik UI, the accessible Bootstrap component suite for PHP, Laravel and Symfony.",
   "version": "0.1.0",
-  "publisher": "kivudesign",
+  "publisher": "caelrikui",
   "license": "MIT",
   "icon": "images/icon.png",
   "galleryBanner": { "color": "#0a58ca", "theme": "dark" },

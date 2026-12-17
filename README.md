@@ -78,5 +78,5 @@ The tag run also runs `./gradlew verifyPlugin`. It then creates a GitHub release
 
 ## Publishing
 
-- VS Code Marketplace: `npx vsce publish` (publisher `kivudesign` in `vscode/package.json` must exist). The icon `vscode/images/icon.png` is Caelrik's `site/public/logo.svg` rendered at 256×256; PhpStorm uses the SVG itself as `META-INF/pluginIcon.svg`. Open VSX: `npx ovsx publish`.
+- VS Code Marketplace: `npx vsce publish` (publisher `caelrikui` in `vscode/package.json` must exist). The icon `vscode/images/icon.png` is Caelrik's `site/public/logo.svg` rendered at 256×256; PhpStorm uses the SVG itself as `META-INF/pluginIcon.svg`. Open VSX: `npx ovsx publish`.
 - JetBrains Marketplace: `./gradlew publishPlugin` with `PUBLISH_TOKEN`, after a first manual upload.
