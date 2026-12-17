@@ -28,7 +28,7 @@ async function complete(doc: vscode.TextDocument, pos: vscode.Position, trigger?
 const label = (i: vscode.CompletionItem) => (typeof i.label === 'string' ? i.label : i.label.label);
 
 test('activates and registers its commands', async () => {
-  const ext = vscode.extensions.getExtension('caelrikui.caelrik-ui')!;
+  const ext = vscode.extensions.getExtension('caelrik-ui.caelrik-ui')!;
   await ext.activate();
   const commands = await vscode.commands.getCommands(true);
   for (const id of ['caelrik.check', 'caelrik.publishAssets', 'caelrik.newTheme', 'caelrik.themeCheck', 'caelrik.themeBuild', 'caelrik.openDocs', 'caelrik.insertComponent']) {
