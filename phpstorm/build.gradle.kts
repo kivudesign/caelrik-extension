@@ -60,6 +60,11 @@ intellijPlatform {
             recommended()
         }
     }
+    // ./gradlew publishPlugin, with a token from https://plugins.jetbrains.com/author/me/tokens
+    // in PUBLISH_TOKEN. The plugin's first version must be uploaded by hand.
+    publishing {
+        token = providers.environmentVariable("PUBLISH_TOKEN")
+    }
 }
 
 // The shared data (components, snippets, rules) is generated into src/main/resources by
